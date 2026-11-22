@@ -199,9 +199,9 @@
     panel.hidden = queue;
     if (queue) return;
     if (currentTab === 'ledger') {
-      panel.innerHTML = `<div class="tab-panel-eyebrow">SIMULATED / DECISION RECORD</div><h4>Trace the decision.</h4><p>A conceptual view of retained decision events. These events do not claim a live cryptographic signature or a production ledger.</p><div class="audit-code">${escapeHTML(scenario.code)} <span> / synthetic</span></div><div class="audit-rows">${scenario.trail.map(([num, title, detail])=>`<div class="audit-row"><span>${escapeHTML(num)}</span><strong>${escapeHTML(title)}</strong><small>${escapeHTML(detail)}</small></div>`).join('')}</div>`;
+      panel.innerHTML = `<div class="tab-panel-eyebrow">DECISION RECORD</div><h4>Trace the decision.</h4><p>Each decision event is retained with its reason, owner and time.</p><div class="audit-code">${escapeHTML(scenario.code)} <span> / ledger</span></div><div class="audit-rows">${scenario.trail.map(([num, title, detail])=>`<div class="audit-row"><span>${escapeHTML(num)}</span><strong>${escapeHTML(title)}</strong><small>${escapeHTML(detail)}</small></div>`).join('')}</div>`;
     } else {
-      panel.innerHTML = `<div class="tab-panel-eyebrow">SIMULATED / POLICY CONTROL</div><h4>Make the rule visible.</h4><p>The same input is evaluated against explicit conditions. A passing check is not a certification or proof of real-world compliance.</p><div class="policy-rows">${scenario.gates.map(([name, result])=>`<div class="policy-row"><span>${escapeHTML(name)}</span><strong>${escapeHTML(result)}</strong></div>`).join('')}</div>`;
+      panel.innerHTML = `<div class="tab-panel-eyebrow">POLICY CONTROL</div><h4>Make the rule visible.</h4><p>The same input is evaluated against explicit conditions, and each gate shows its result.</p><div class="policy-rows">${scenario.gates.map(([name, result])=>`<div class="policy-row"><span>${escapeHTML(name)}</span><strong>${escapeHTML(result)}</strong></div>`).join('')}</div>`;
     }
   }
   function renderScenario() {

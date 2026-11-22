@@ -20,7 +20,7 @@ test('form is intentionally minimal', async ({ page }) => {
   await expect(form.locator('#lead-lisbon')).toHaveCount(0);
   await expect(form.locator('#lead-kind')).toHaveCount(0);
   await expect(form.locator('[data-lead-plan]')).toHaveCount(0);
-  await expect(form.getByRole('button', { name: /Request pilot access/i })).toHaveCount(1);
+  await expect(form.getByRole('button', { name: /Request access/i })).toHaveCount(1);
 });
 
 test('successful submit stays on site and shows success', async ({ page }) => {
@@ -37,7 +37,7 @@ test('successful submit stays on site and shows success', async ({ page }) => {
   const before = page.url();
   await page.locator('#lead-biz').fill('La Curandera');
   await page.locator('#lead-email').fill('owner@example.com');
-  await page.getByRole('button', { name: /Request pilot access/i }).click();
+  await page.getByRole('button', { name: /Request access/i }).click();
 
   await expect(page.locator('#lead-status')).toContainText('Request sent');
   await expect(page.locator('#lead-status')).toBeVisible();
@@ -143,7 +143,7 @@ test('double tap cannot create duplicate submissions', async ({ page }) => {
   await gotoForm(page);
   await page.locator('#lead-biz').fill('Business');
   await page.locator('#lead-email').fill('owner@example.com');
-  const submit = page.getByRole('button', { name: /Request pilot access/i });
+  const submit = page.getByRole('button', { name: /Request access/i });
   await submit.click();
   await page.locator('#lead-form').evaluate(form => form.requestSubmit());
 
@@ -167,7 +167,7 @@ test('server failure stays in-page, restores button, and allows retry', async ({
   await page.locator('#lead-form').evaluate(form => form.requestSubmit());
 
   await expect(page.locator('#lead-error')).toContainText('couldn’t send');
-  await expect(page.getByRole('button', { name: /Request pilot access/i })).toBeEnabled();
+  await expect(page.getByRole('button', { name: /Request access/i })).toBeEnabled();
 
   await page.locator('#lead-form').evaluate(form => form.requestSubmit());
   await expect(page.locator('#lead-status')).toContainText('Request sent');
@@ -210,7 +210,7 @@ test('mobile layout has no horizontal overflow and CTA remains usable', async ({
   }));
   expect(overflow.width).toBeLessThanOrEqual(overflow.client + 1);
 
-  const button = page.getByRole('button', { name: /Request pilot access/i });
+  const button = page.getByRole('button', { name: /Request access/i });
   const box = await button.boundingBox();
   expect(box.width).toBeGreaterThan(250);
   expect(box.x).toBeGreaterThanOrEqual(0);
@@ -305,7 +305,7 @@ test('failed submission preserves entered values and clears busy state', async (
   await expect(page.locator('#lead-biz')).toHaveValue('Café Ñ');
   await expect(page.locator('#lead-email')).toHaveValue('owner@example.com');
   await expect(page.locator('#lead-form')).toHaveAttribute('aria-busy', 'false');
-  await expect(page.getByRole('button', { name: /Request pilot access/i })).toBeEnabled();
+  await expect(page.getByRole('button', { name: /Request access/i })).toBeEnabled();
 });
 
 test('busy state is exposed while a request is in flight', async ({ page }) => {
@@ -318,7 +318,7 @@ test('busy state is exposed while a request is in flight', async ({ page }) => {
   await gotoForm(page);
   await page.locator('#lead-biz').fill('Business');
   await page.locator('#lead-email').fill('owner@example.com');
-  await page.getByRole('button', { name: /Request pilot access/i }).click();
+  await page.getByRole('button', { name: /Request access/i }).click();
 
   await expect(page.locator('#lead-form')).toHaveAttribute('aria-busy', 'true');
   await expect(page.locator('.lead-submit')).toBeDisabled();
