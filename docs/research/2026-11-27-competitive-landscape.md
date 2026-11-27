@@ -92,3 +92,13 @@ Shared browser storefront + reviewed, versioned offer + contextual actions; rest
 
 ## Remaining verification
 No vendor login, contract, authenticated sandbox test, systematic review census, current full financial statements or paid pilot evidence in this update. Confirm before implementation or investor claims.
+
+## Supplement — regional, studio and adjacent workflows
+- Mexico: Soft Restaurant 12 documents an e-menu QR, scheduled orders and remote card payment links sent through WhatsApp. Its digital-menu add-on supports waiter authorization and suggested items. https://softrestaurant.com/docs-manual-interactivo-soft-restaurant-12 ; https://softrestaurant.com/addons/menu-digital
+- Studio: bsport describes class/appointment booking, membership, class passes, waiting lists, payments and branded apps. https://pro.bsport.io/es/caracteristicas
+- Solo service: SimplyBook.me publishes authenticated booking API documentation. https://simplybook.me/es/api/developer-api/tab/rest_api
+- Experiences: FareHarbor exposes partner availability, price and booking APIs; confirm restrictions, commercial access and agreement. https://developer.fareharbor.com/api/external/v1/ ; https://help.fareharbor.com/hc/en-us/articles/53778629402651-Working-with-External-APIs
+- Retail: Square's commerce APIs cover orders, catalogue, payments and inventory, including pickup and in-store fulfillment. https://developer.squareup.com/docs/commerce
+
+### Published price benchmarks, not procurement quotes
+Last.app lists €50/95/175 and €46/87/162 monthly per location plus VAT in different sections of its pricing page; confirm billing period, €500 setup and QR transaction fee of 1.5%. Booksy Spain lists €34.99/month + VAT and €8 per additional team member, plus optional Boost 30% first visit fee. flowww lists €190/290/390 onboarding prices excluding VAT and API access in its highest tier. AgendaPro Mexico lists MXN 1,500 Premium and 4,500 Pro per month excluding VAT, with API in Pro. This is not an equivalent-bundle comparison: request actual quotes, integration rights and processing terms before committing. Sources: https://www.last.app/en/pricing ; https://biz.booksy.com/es-es/precios ; https://www.flowww.es/precios ; https://agendapro.com/mx/planes
