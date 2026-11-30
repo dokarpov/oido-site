@@ -11,6 +11,10 @@
 3. **Serve.** Guests browse without installing an app, place orders, add extras, split the bill, leave a tip and send feedback.
 4. **Learn.** The merchant sees orders, top items, service times and feedback in one dashboard.
 
+## Onboarding and pricing
+
+No one-time setup fee. Monthly subscription tiers: Solo €39, Venue €79 and Commerce €129, before VAT. Step-by-step integration documentation targets standard onboarding in under one hour; timing is to be measured in merchant pilots. Production payments and bookings are not assumed available.
+
 ## Public site
 
 - **For businesses:** https://dokarpov.github.io/oido-site/
