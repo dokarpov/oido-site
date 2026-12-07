@@ -1,0 +1,161 @@
+{
+  "master": "WKYrdUboy",
+  "variants": [
+    {
+      "id": "aFBTurfFs",
+      "name": "Editable",
+      "gap": "3px",
+      "padding": "8px 0px 8px 0px",
+      "children": [
+        {
+          "id": "mijMg3D5G",
+          "name": "Basket item · heading",
+          "visible": true,
+          "width": "100%",
+          "height": "auto",
+          "children": [
+            {
+              "id": "I2efz9Ufm",
+              "name": "basket-name",
+              "visible": true,
+              "text": {
+                "type": "reference",
+                "id": "IOHy0PHjR",
+                "providerId": "WKYrdUboy"
+              }
+            }
+          ]
+        },
+        {
+          "id": "TVGNemQBX",
+          "name": "basket-main",
+          "visible": true,
+          "width": "100%",
+          "height": "auto",
+          "children": [
+            {
+              "id": "cerM9tijq",
+              "name": "basket-copy",
+              "visible": true,
+              "minHeight": "44px"
+            }
+          ]
+        },
+        {
+          "id": "qrmnxMFBA",
+          "name": "Price & quantity",
+          "visible": true,
+          "width": "100%",
+          "height": "44px",
+          "children": [
+            {
+              "id": "DxCuLB51v",
+              "name": "basket-price",
+              "visible": true,
+              "text": {
+                "type": "reference",
+                "id": "YbCW8DlgY",
+                "providerId": "WKYrdUboy"
+              }
+            },
+            {
+              "id": "c4NhXP8ib",
+              "name": "basket-quantity",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "l9paoStPE",
+          "name": "basket-lock",
+          "visible": false,
+          "width": "100%",
+          "height": "auto",
+          "children": [
+            {
+              "id": "v:l9paoStPE:0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lVvCjHfm3",
+      "name": "Locked",
+      "gap": "3px",
+      "padding": "8px 0px 8px 0px",
+      "children": [
+        {
+          "id": "lVvCjHfm3mijMg3D5G",
+          "name": "Basket item · heading",
+          "visible": true,
+          "width": "100%",
+          "height": "auto",
+          "children": [
+            {
+              "id": "lVvCjHfm3I2efz9Ufm",
+              "name": "basket-name",
+              "visible": true,
+              "text": {
+                "type": "reference",
+                "id": "IOHy0PHjR",
+                "providerId": "WKYrdUboy"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lVvCjHfm3TVGNemQBX",
+          "name": "basket-main",
+          "visible": true,
+          "width": "100%",
+          "height": "auto",
+          "children": [
+            {
+              "id": "lVvCjHfm3cerM9tijq",
+              "name": "basket-copy",
+              "visible": true,
+              "minHeight": "0px"
+            }
+          ]
+        },
+        {
+          "id": "lVvCjHfm3qrmnxMFBA",
+          "name": "Price & quantity",
+          "visible": true,
+          "width": "100%",
+          "height": "44px",
+          "children": [
+            {
+              "id": "lVvCjHfm3DxCuLB51v",
+              "name": "basket-price",
+              "visible": true,
+              "text": {
+                "type": "reference",
+                "id": "YbCW8DlgY",
+                "providerId": "WKYrdUboy"
+              }
+            },
+            {
+              "id": "lVvCjHfm3c4NhXP8ib",
+              "name": "basket-quantity",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "lVvCjHfm3l9paoStPE",
+          "name": "basket-lock",
+          "visible": true,
+          "width": "100%",
+          "height": "auto",
+          "children": [
+            {
+              "id": "v:lVvCjHfm3l9paoStPE:0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
