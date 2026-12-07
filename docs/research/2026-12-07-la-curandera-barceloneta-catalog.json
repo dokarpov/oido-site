@@ -1,0 +1,357 @@
+{
+  "source": "https://lacuranderabcn.com/",
+  "scope": "La Barceloneta, menu section beginning Pack Tacochela; excludes Eixample section",
+  "retrieved": "2026-12-07",
+  "notes": [
+    "Public menu facts, localized descriptions are faithful paraphrases/translations, not a merchant-approved translation.",
+    "No exact recipe or allergens inferred where source is silent. Missing descriptions use null. Price and availability are separate: availability and exact topping choices require merchant confirmation.",
+    "Product IDs and display names preserve the existing prototype where possible. One source-confirmed missing cocktail added. Menu categories retain existing app grouping."
+  ],
+  "items": [
+    {
+      "id": "taco-pack",
+      "name": "Pack Tacochela",
+      "category": "Combos",
+      "cents": 1299,
+      "description": {
+        "EN": "Three tacos: choose Carnaza, Setas al Pastor or Cochinita Pibil. Add a Michelada for €3.",
+        "ES": "Tres tacos a elegir entre Carnaza, Setas al Pastor y Cochinita Pibil. Michelada opcional: 3 €.",
+        "CA": "Tres tacos a triar entre Carnaza, Setas al Pastor i Cochinita Pibil. Michelada opcional: 3 €."
+      },
+      "required": 3,
+      "choices": [
+        "Carnaza",
+        "Setas al Pastor",
+        "Cochinita Pibil"
+      ],
+      "extra": "Michelada",
+      "extraCents": 300
+    },
+    {
+      "id": "nacho-pack",
+      "name": "Pack Nachochela",
+      "category": "Combos",
+      "cents": 1595,
+      "description": {
+        "EN": "Nachos with two cañas or soft drinks. Extra guacamole: €2.50.",
+        "ES": "Nachos con dos cañas o refrescos. Guacamole adicional: 2,50 €.",
+        "CA": "Nachos amb dues canyes o refrescos. Guacamole addicional: 2,50 €."
+      },
+      "required": 2,
+      "choices": [
+        "Caña",
+        "Coca-Cola",
+        "Coca-Cola Zero",
+        "Sprite"
+      ],
+      "extra": "Extra guacamole",
+      "extraCents": 250
+    },
+    {
+      "id": "carnaza",
+      "name": "Carnaza",
+      "category": "Tacos",
+      "cents": 425,
+      "description": {
+        "EN": "Steamed, shredded beef with onion and coriander.",
+        "ES": "Ternera desmechada al vapor, cebolla y cilantro.",
+        "CA": "Vedella esmicolada al vapor, ceba i coriandre."
+      }
+    },
+    {
+      "id": "cochinita",
+      "name": "Cochinita Pibil",
+      "category": "Tacos",
+      "cents": 425,
+      "description": {
+        "EN": "Pork marinated in achiote, with red onion.",
+        "ES": "Cerdo marinado con achiote y cebolla morada.",
+        "CA": "Porc marinat amb achiote i ceba morada."
+      }
+    },
+    {
+      "id": "setas",
+      "name": "Setas al Pastor",
+      "category": "Tacos",
+      "cents": 425,
+      "description": {
+        "EN": "Mushrooms cooked in an adobo of three chillies.",
+        "ES": "Setas cocidas en adobo de tres chiles.",
+        "CA": "Bolets cuinats en adob de tres xilis."
+      }
+    },
+    {
+      "id": "daily",
+      "name": "Taco del día",
+      "category": "Tacos",
+      "cents": 425,
+      "description": null
+    },
+    {
+      "id": "guac",
+      "name": "Guacamole con totopos",
+      "category": "Sides",
+      "cents": 1150,
+      "description": null
+    },
+    {
+      "id": "nachos",
+      "name": "Nachos",
+      "category": "Sides",
+      "cents": 1495,
+      "description": {
+        "EN": "Totopos with cheese, beans and pico de gallo. Extra guacamole: €2.50.",
+        "ES": "Totopos, queso, frijoles y pico de gallo. Guacamole adicional: 2,50 €.",
+        "CA": "Totopos amb formatge, mongetes i pico de gallo. Guacamole addicional: 2,50 €."
+      },
+      "extra": "Extra guacamole",
+      "extraCents": 250
+    },
+    {
+      "id": "quesadilla",
+      "name": "Quesadillas",
+      "category": "Sides",
+      "cents": 690,
+      "description": {
+        "EN": "Two quesadillas. Add a topping from the menu for €1.",
+        "ES": "Dos quesadillas. Extra de la carta por 1 €.",
+        "CA": "Dues quesadillas. Extra de la carta per 1 €."
+      },
+      "extra": "Topping from menu",
+      "extraCents": 100
+    },
+    {
+      "id": "michelada",
+      "name": "Michelada mexicana",
+      "category": "Drinks",
+      "cents": 750,
+      "description": null
+    },
+    {
+      "id": "national",
+      "name": "Michelada nacional",
+      "category": "Drinks",
+      "cents": 600,
+      "description": null
+    },
+    {
+      "id": "pacifico",
+      "name": "Pacífico",
+      "category": "Drinks",
+      "cents": 450,
+      "description": null
+    },
+    {
+      "id": "modelo",
+      "name": "Negra Modelo",
+      "category": "Drinks",
+      "cents": 450,
+      "description": null
+    },
+    {
+      "id": "frozen",
+      "name": "Margarita limón frozen",
+      "category": "Drinks",
+      "cents": 890,
+      "description": null
+    },
+    {
+      "id": "cana",
+      "name": "Caña",
+      "category": "Drinks",
+      "cents": 250,
+      "description": null
+    },
+    {
+      "id": "copa",
+      "name": "Copa",
+      "category": "Drinks",
+      "cents": 350,
+      "description": null
+    },
+    {
+      "id": "jarra",
+      "name": "Jarra",
+      "category": "Drinks",
+      "cents": 700,
+      "description": null
+    },
+    {
+      "id": "sangria",
+      "name": "Sangría copa 330 ml",
+      "category": "Drinks",
+      "cents": 500,
+      "description": null
+    },
+    {
+      "id": "coke",
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "cents": 300,
+      "description": null
+    },
+    {
+      "id": "zero",
+      "name": "Coca-Cola Zero",
+      "category": "Drinks",
+      "cents": 300,
+      "description": null
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "category": "Drinks",
+      "cents": 300,
+      "description": null
+    },
+    {
+      "id": "jamaica",
+      "name": "Agua de Jamaica",
+      "category": "Drinks",
+      "cents": 350,
+      "description": null
+    },
+    {
+      "id": "mezcal-house",
+      "name": "Mezcal de la casa",
+      "category": "Drinks",
+      "cents": 500,
+      "description": null
+    },
+    {
+      "id": "mezcal",
+      "name": "Mezcales",
+      "category": "Drinks",
+      "cents": 750,
+      "description": null
+    },
+    {
+      "id": "mezcal-premium",
+      "name": "Mezcal premium",
+      "category": "Drinks",
+      "cents": 900,
+      "description": null
+    },
+    {
+      "id": "tequila-corrales",
+      "name": "Tequila Corrales",
+      "category": "Drinks",
+      "cents": 400,
+      "description": null
+    },
+    {
+      "id": "tequila-house",
+      "name": "Tequila de la casa",
+      "category": "Drinks",
+      "cents": 600,
+      "description": null
+    },
+    {
+      "id": "tequila",
+      "name": "Tequilas",
+      "category": "Drinks",
+      "cents": 700,
+      "description": null
+    },
+    {
+      "id": "reposado",
+      "name": "Tequilas reposados",
+      "category": "Drinks",
+      "cents": 800,
+      "description": null
+    },
+    {
+      "id": "margarita",
+      "name": "Margarita",
+      "category": "Drinks",
+      "cents": 1100,
+      "description": {
+        "EN": "Tequila and citrus, with Cointreau or agave depending on the version.",
+        "ES": "Tequila y cítricos, con Cointreau o agave según la versión.",
+        "CA": "Tequila i cítrics, amb Cointreau o atzavara segons la versió."
+      }
+    },
+    {
+      "id": "curanderito",
+      "name": "Curanderito",
+      "category": "Drinks",
+      "cents": 1100,
+      "description": {
+        "EN": "Tequila, lime and grapefruit soda.",
+        "ES": "Tequila, lima y soda de pomelo.",
+        "CA": "Tequila, llima i refresc d'aranja."
+      }
+    },
+    {
+      "id": "guepe",
+      "name": "Guêpe Vert",
+      "category": "Drinks",
+      "cents": 1100,
+      "description": {
+        "EN": "Spicy tequila, agave, cucumber, coriander and citrus.",
+        "ES": "Tequila picante, agave, pepino, cilantro y cítricos.",
+        "CA": "Tequila picant, atzavara, cogombre, coriandre i cítrics."
+      }
+    },
+    {
+      "id": "tommy",
+      "name": "Tommy’s Margarita",
+      "category": "Drinks",
+      "cents": 1100,
+      "description": {
+        "EN": "Tequila and citrus, with Cointreau or agave depending on the version.",
+        "ES": "Tequila y cítricos, con Cointreau o agave según la versión.",
+        "CA": "Tequila i cítrics, amb Cointreau o atzavara segons la versió."
+      }
+    },
+    {
+      "id": "mezcalita",
+      "name": "Mezcalita",
+      "category": "Drinks",
+      "cents": 1100,
+      "description": null
+    },
+    {
+      "id": "mule",
+      "name": "Mezcal Mule",
+      "category": "Drinks",
+      "cents": 1100,
+      "description": null
+    },
+    {
+      "id": "oaxaca",
+      "name": "Oaxaca Old Fashioned",
+      "category": "Drinks",
+      "cents": 1100,
+      "description": null
+    },
+    {
+      "id": "aperol",
+      "name": "Aperol Spritz",
+      "category": "Drinks",
+      "cents": 1100,
+      "description": null
+    },
+    {
+      "id": "bloody",
+      "name": "Bloody Mary Mezcal",
+      "category": "Drinks",
+      "cents": 1100,
+      "description": null
+    },
+    {
+      "id": "jamaiquito",
+      "name": "Jamaiquito",
+      "category": "Drinks",
+      "cents": 1100,
+      "description": null
+    },
+    {
+      "id": "cura-la-cruda",
+      "name": "Cura La Cruda",
+      "category": "Drinks",
+      "cents": 1100,
+      "description": null
+    }
+  ]
+}
